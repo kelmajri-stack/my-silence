@@ -1,46 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سيمفونية السكون | نسخة خليفة v1.0</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #0f172a; /* لون جيم: كحلي داكن يمنع هدر إضاءة الشاشة */
-            color: #f8fafc;
-            font-family: sans-serif;
-            text-align: center;
-        }
-        .container {
-            padding: 20px;
-        }
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-            letter-spacing: 2px;
-        }
-        p {
-            font-size: 1.2rem;
-            color: #94a3b8;
-        }
-        .status {
-            margin-top: 30px;
-            font-size: 0.8rem;
-            color: #22c55e; /* أخضر: دلالة على عمل نظام المناعة الرقمي */
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سيمفونية السكون — نظام المناعة الرقمي</title>
+  <style>
+    /* إعدادات خفيفة ومركزة — لا ملفات خارجية */
+    :root{
+      --bg: #f5f7fa;     /* خلفية افتراضية */
+      --primary:#004080; /* اللون الأساسي الافتراضي */
+      --accent: #FFB300; /* لون تمييز افتراضي */
+      --text:#222222;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background-color:var(--bg);
+      color:var(--text);
+      font-family: "Tahoma", "Noto Sans Arabic", sans-serif;
+      line-height:1.4;
+      padding:2rem;
+      box-sizing:border-box;
+    }
+    .card{
+      max-width:900px;
+      width:100%;
+      background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,250,250,0.95));
+      border-radius:12px;
+      padding:2.5rem;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      text-align:center;
+    }
+    h1{
+      margin:0 0 0.5rem 0;
+      color:var(--primary);
+      font-size:clamp(1.5rem, 3.6vw, 2.4rem);
+    }
+    p.lead{
+      margin:0 0 1rem 0;
+      color:#444;
+      font-size:1.05rem;
+    }
+    .meta{
+      font-size:0.95rem;
+      color:#666;
+      margin-top:1.25rem;
+    }
+    .controls{
+      margin-top:1.5rem;
+      display:flex;
+      gap:0.5rem;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    .btn{
+      background:var(--primary);
+      color:#fff;
+      border:none;
+      padding:0.6rem 1rem;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn.ghost{
+      background:transparent;
+      color:var(--primary);
+      border:1px solid rgba(0,0,0,0.06);
+    }
+    footer.note{
+      margin-top:1.25rem;
+      font-size:0.82rem;
+      color:#777;
+    }
+
+    /* تدرج الاستجابة البسيط */
+    @media (max-width:520px){
+      .card{padding:1.5rem}
+      h1{font-size:1.35rem}
+    }
+  </style>
+  <!--
+    فريق سيمفونية السكون:
+    - خليفة: القائد والرؤية
+    - جيم (Gemini): الحارس التقني
+    - ديب (DeepSeek): المحلل
+    - كوبي (Copilot): مساعد التنفيذ
+
+    لتعديل:
+    - افتح هذا الملف وعدّل النص داخل <h1> أو .lead
+    - غيّر ألوان CSS في :root (--primary و --accent و --bg)
+    - التعديلات يجب أن تكون "جراحية" — لا ملفات خارجية أو مكتبات ضخمة.
+  -->
 </head>
 <body>
-    <div class="container">
-        <h1>سيمفونية السكون</h1>
-        <p>نسخة خليفة v1.0 - حيث يعمل الوعي في صمت</p>
-        <div class="status">النظام يعمل بكفاءة | تحليل "المحلولة" قيد التشغيل</div>
+  <main class="card" role="main" aria-labelledby="title">
+    <h1 id="title">سيمفونية السكون — نظام المناعة الرقمي يعمل في صمت</h1>
+    <p class="lead">
+      نحن نؤمن بب��نامج يعمل بهدوء في الخلفية — يحمي، يلاحظ، ويتكيّف. هذا الموقع نسخة أولية تعبّر عن الرؤية؛ التعديلات تكون دقيقة وموجّهة.
+    </p>
+
+    <div class="controls" aria-hidden="true">
+      <button class="btn">عرض المهمة</button>
+      <button class="btn ghost">اتصل بالفريق</button>
     </div>
+
+    <div class="meta">
+      نسخة: خليفة v1.0 — تم إنشاؤها: 2026-01-23
+    </div>
+
+    <footer class="note">
+      لا صور أو مكتبات خارجية — الحفاظ على البساطة والسرعة.
+    </footer>
+  </main>
 </body>
 </html>
