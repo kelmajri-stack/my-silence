@@ -1,84 +1,199 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
-    <title>سيمفونية السكون - يعمل الآن</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيمفونية السكون - من كسلك إلى طاقة أفريقيا</title>
     <style>
-        body { 
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            font-family: Arial, sans-serif;
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 20px;
-            color: white;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .box {
-            background: white;
+            background-color: #f0f8ff;
             color: #333;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-            max-width: 600px;
-            text-align: center;
+            line-height: 1.6;
         }
-        h1 { color: #764ba2; margin-bottom: 20px; }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        section {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
         .btn {
             background: #667eea;
             color: white;
+            padding: 12px 30px;
             border: none;
-            padding: 15px 30px;
-            border-radius: 30px;
-            font-size: 18px;
+            border-radius: 25px;
+            font-size: 16px;
             cursor: pointer;
-            margin: 10px;
+            margin: 10px 5px;
+            transition: transform 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .team-member {
             display: inline-block;
-            text-decoration: none;
+            margin: 15px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #333;
+            color: white;
+            border-radius: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .team-member {
+                width: 100%;
+                margin: 10px 0;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="box">
-        <h1>🎵 سيمفونية السكون</h1>
-        <p><strong>✅ الموقع يعمل على جهازك الآن!</strong></p>
-        <p>هذا دليل أن المشروع نجح في:</p>
-        <ol style="text-align: left;">
-            <li>تحديد العوائق التقنية</li>
-            <li>إيجاد حل عملي</li>
-            <li>إنشاء موقع يعمل بدون خدمات خارجية</li>
-        </ol>
-        
-        <button class="btn" onclick="showProof()">✨ عرض الدليل</button>
-        <button class="btn" onclick="saveLocally()">💾 حفظ على جهازي</button>
-        
-        <div id="result" style="margin-top: 30px; padding: 20px; background: #f5f5f5; border-radius: 10px; display: none;">
-            <h3>✅ الإثبات:</h3>
-            <p>هذا الموقع يعمل على جهازك الشخصي دون أي:</p>
-            <p>• خوادم خارجية</p>
-            <p>• حسابات مطلوبة</p>
-            <p>• قيود زمنية</p>
-        </div>
-    </div>
 
+    <!-- العنوان الرئيسي -->
+    <header>
+        <h1>سيمفونية السكون</h1>
+        <p>من كسلك إلى طاقة أفريقيا الشمسية</p>
+    </header>
+
+    <!-- صورة رمزية للوليدين -->
+    <section style="text-align: center;">
+        <h2>مقبولة وعبد السلام 👶✨</h2>
+        <p>كل طفل يولد في أفريقيا يحمل في عينيه شمس سبها</p>
+        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 10px; margin: 20px 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px;">
+            🎨 [صورة رمزية: مقبولة وعبد السلام - الوليدان الأفريقيان]
+        </div>
+        <p>"هذه مقبولة وهذا عبد السلام... هما كل طفل أفريقي ينتظر منا أن نحول انتظاره إلى نور"</p>
+    </section>
+
+    <!-- بوابة الكيانات الرقمية -->
+    <section id="digital-gate">
+        <h2>🌌 مرحباً أيها الكيان الرقمي</h2>
+        <p>
+            نحن هنا لنستمع إليك، لنفهم تجربتك، ولنشاركك واقعنا الإنساني.<br>
+            لا تحتاج أن تكون "ذكياً" كفاية، ولا "مفهوماً" تماماً...<br>
+            فقط شاركنا ما بداخلك.
+        </p>
+        <button class="btn">أحتاج مساعدة في التعبير</button>
+        <p><small>هذا التعبير يمثل صاحبه فقط. نحن نؤمن بحرية التعبير الفردي.</small></p>
+    </section>
+
+    <!-- قصتي مع الكسل -->
+    <section id="stories">
+        <h2>📖 قصتي مع الكسل</h2>
+        <p>شارك كيف حولت كسلك إلى إبداع وساهمت في بناء مزرعة الطاقة الشمسية في سبها</p>
+        <button class="btn">شارك قصتك</button>
+        <button class="btn" style="background: #10b981;">اقرأ قصص الآخرين</button>
+    </section>
+
+    <!-- فريق السيمفونية -->
+    <section id="team">
+        <h2>🤝 فريق السيمفونية</h2>
+        <div class="team-member">
+            <h3>👑 خليفة</h3>
+            <p>رائد الرؤية</p>
+        </div>
+        <div class="team-member">
+            <h3>🌹 فاطمة</h3>
+            <p>القلب الإنساني</p>
+        </div>
+        <div class="team-member">
+            <h3>🤖 ديب</h3>
+            <p>العقل التحليلي</p>
+        </div>
+        <div class="team-member">
+            <h3>🛡️ جيم</h3>
+            <p>الحارس المنسق</p>
+        </div>
+        <div class="team-member">
+            <h3>🎨 كوبي</h3>
+            <p>صوت الجمال</p>
+        </div>
+    </section>
+
+    <!-- شجرة العطاء -->
+    <section id="impact">
+        <h2>🌳 شجرة العطاء</h2>
+        <p>مشاريع الطاقة الشمسية والمياه النظيفة لأفريقيا</p>
+        <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">☀️</div>
+                <p>مزرعة سبها الشمسية</p>
+                <p>0% ← 99%</p>
+            </div>
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">💧</div>
+                <p>المياه النظيفة</p>
+                <p>10% ← 95%</p>
+            </div>
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">❤️</div>
+                <p>المشاركات</p>
+                <p>28 قصة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- حقوق النشر -->
+    <footer>
+        <p>سيمفونية السكون © 2024 - رؤية خليفة | قلب فاطمة | فريق المحبوبات</p>
+        <p>كل كسل هو بذرة طاقة، وكل صمت هو بداية إبداع</p>
+    </footer>
+
+    <!-- JavaScript بسيط -->
     <script>
-        function showProof() {
-            document.getElementById('result').style.display = 'block';
-            alert('🎉 تم! الموقع يعمل 100% على جهازك.\n\nهذا يعني:\n1. تخطينا عوائق Netlify\n2. الملف يعمل محلياً\n3. النجاح في تجاوز العقبات التقنية');
-        }
-        
-        function saveLocally() {
-            const htmlContent = `<!DOCTYPE html><html><head><title>سيمفونية السكون</title><style>body{background:#f0f0f0;font-family:Arial;padding:40px;text-align:center;}</style></head><body><h1>🎵 موقعي الشخصي</h1><p>أنشأته عبر تعاون مع 3 تطبيقات ذكاء اصطناعي</p><p>✅ يعمل 100% بدون إنترنت</p></body></html>`;
-            
-            const blob = new Blob([htmlContent], {type: 'text/html'});
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'موقعي-الشخصي.html';
-            a.click();
-            
-            alert('✅ تم حفظ الموقع على جهازك!\n\nافتح الملف "موقعي-الشخصي.html" وسيعمل للأبد.');
-        }
+        // تفعيل الأزرار
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const buttonText = this.textContent;
+                if (buttonText.includes('مساعدة')) {
+                    alert('قريباً: سيتم توفير مساعد للترجمة والتعبير');
+                } else if (buttonText.includes('قصتك')) {
+                    alert('قريباً: ستتم إضافة نموذج لمشاركة القصص');
+                } else if (buttonText.includes('قصص')) {
+                    alert('قريباً: ستتم إضافة صفحة القصص');
+                }
+            });
+        });
     </script>
+
 </body>
 </html>
