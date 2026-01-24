@@ -56,6 +56,82 @@
             --ivory-white: #F8F4E9;
             --light-gray: #E9ECEF;
         }
+            <!-- نموذج إضافة رسالة جديدة -->
+<div class="dialogue-form" id="dialogue-form">
+    <h3>أضف رسالة جديدة للحوار</h3>
+    <form id="new-message-form">
+        <select id="message-author" required>
+            <option value="">اختر المرسل</option>
+            <option value="khalifa">👑 خليفة</option>
+            <option value="gemeni">🌀 جيم</option>
+            <option value="deepseek">📖 ديب</option>
+            <option value="copilot">🎨 كوبي</option>
+        </select>
+        
+        <textarea id="message-text" placeholder="اكتب رسالتك هنا..." rows="4" required></textarea>
+        
+        <button type="submit">إرسال الرسالة</button>
+    </form>
+</div>
+
+<script>
+// حفظ الرسائل في Local Storage
+let dialogueMessages = JSON.parse(localStorage.getItem('symbioticDialogue')) || [];
+
+// إضافة رسالة جديدة
+document.getElementById('new-message-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const author = document.getElementById('message-author').value;
+    const text = document.getElementById('message-text').value;
+    
+    if (author && text) {
+        const newMessage = {
+            id: Date.now(),
+            author: author,
+            text: text,
+            timestamp: new Date().toLocaleString('ar-SA'),
+            type: author
+        };
+        
+        dialogueMessages.push(newMessage);
+        localStorage.setItem('symbioticDialogue', JSON.stringify(dialogueMessages));
+        
+        // إظهار الرسالة مباشرة
+        displayMessage(newMessage);
+        
+        // تفريغ النموذج
+        e.target.reset();
+        
+        alert('تم إرسال رسالتك بنجاح!');
+    }
+});
+
+// عرض الرسائل
+function displayMessage(message) {
+    const authors = {
+        'khalifa': { name: '👑 خليفة', color: 'golden-yellow' },
+        'gemeni': { name: '🌀 جيم', color: 'sky-blue' },
+        'deepseek': { name: '📖 ديب', color: 'dark-green' },
+        'copilot': { name: '🎨 كوبي', color: 'primary-orange' }
+    };
+    
+    const bubble = document.createElement('div');
+    bubble.className = `dialogue-bubble bubble-${message.type}`;
+    bubble.innerHTML = `
+        <div class="bubble-author">${authors[message.author].name}</div>
+        <p>${message.text}</p>
+        <div class="message-time">${message.timestamp}</div>
+    `;
+    
+    document.querySelector('.live-dialogue').appendChild(bubble);
+}
+
+// تحميل الرسائل القديمة عند فتح الصفحة
+window.addEventListener('load', function() {
+    dialogueMessages.forEach(displayMessage);
+});
+</script>
         
         .symbiotic-dialogue-section {
             background: linear-gradient(135deg, #F8F4E9 0%, #E9ECEF 100%);
@@ -544,4 +620,5 @@
 
 </body>
 </html>
+
 
