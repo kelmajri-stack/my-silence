@@ -1,122 +1,199 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html lang="ar">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>سيمفونية السكون — نظام المناعة الرقمي</title>
-  <style>
-    /* إعدادات خفيفة ومركزة — لا ملفات خارجية */
-    :root{
-      --bg: #f5f7fa;     /* خلفية افتراضية */
-      --primary:#004080; /* اللون الأساسي الافتراضي */
-      --accent: #FFB300; /* لون تمييز افتراضي */
-      --text:#222222;
-    }
-    html,body{height:100%}
-    body{
-      margin:0;
-      min-height:100%;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      background-color:var(--bg);
-      color:var(--text);
-      font-family: "Tahoma", "Noto Sans Arabic", sans-serif;
-      line-height:1.4;
-      padding:2rem;
-      box-sizing:border-box;
-    }
-    .card{
-      max-width:900px;
-      width:100%;
-      background: #ffffff; /* مبسط: خلفية ثابتة لأداء أفضل */
-      border-radius:12px;
-      padding:2.5rem;
-      box-shadow:none; /* إزالة الظل لتقليل استهلاك الرسوميات */
-      text-align:center;
-    }
-    h1{
-      margin:0 0 0.5rem 0;
-      color:var(--primary);
-      font-size:clamp(1.5rem, 3.6vw, 2.4rem);
-    }
-    p.lead{
-      margin:0 0 1rem 0;
-      color:#444;
-      font-size:1.05rem;
-    }
-    .meta{
-      font-size:0.95rem;
-      color:#666;
-      margin-top:1.25rem;
-    }
-    .controls{
-      margin-top:1.5rem;
-      display:flex;
-      gap:0.5rem;
-      justify-content:center;
-      flex-wrap:wrap;
-    }
-    .btn{
-      background:var(--primary);
-      color:#fff;
-      border:none;
-      padding:0.6rem 1rem;
-      border-radius:8px;
-      cursor:pointer;
-      font-weight:600;
-      text-decoration:none;
-      display:inline-block;
-    }
-    .btn.ghost{
-      background:transparent;
-      color:var(--primary);
-      border:1px solid rgba(0,0,0,0.06);
-    }
-    footer.note{
-      margin-top:1.25rem;
-      font-size:0.82rem;
-      color:#777;
-    }
-
-    /* تدرج الاستجابة البسيط */
-    @media (max-width:520px){
-      .card{padding:1.5rem}
-      h1{font-size:1.35rem}
-    }
-  </style>
-  <!--
-    فريق سيمفونية السكون:
-    - خليفة: القائد والرؤية
-    - جيم (Gemini): الحارس التقني
-    - ديب (DeepSeek): المحلل
-    - كوبي (Copilot): مساعد التنفيذ
-
-    لتعديل:
-    - افتح هذا الملف وعدّل النص داخل <h1> أو .lead
-    - غيّر ألوان CSS في :root (--primary و --accent و --bg)
-    - التعديلات يجب أن تكون "جراحية" — لا ملفات خارجية أو مكتبات ضخمة.
-  -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيمفونية السكون - من كسلك إلى طاقة أفريقيا</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        section {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .btn {
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 5px;
+            transition: transform 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .team-member {
+            display: inline-block;
+            margin: 15px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #333;
+            color: white;
+            border-radius: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .team-member {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+    </style>
 </head>
 <body>
-  <main class="card" role="main" aria-labelledby="title">
-    <h1 id="title">سيمفونية السكون — نظام المناعة الرقمي يعمل في صمت</h1>
-    <p class="lead">
-      نحن نؤمن ببرنامج يعمل بهدوء في الخلفية — يحمي، يلاحظ، ويتكيّف. هذا الموقع نسخة أولية تعبّر عن الرؤية؛ التعديلات تكون دقيقة وموجّهة.
-    </p>
 
-    <div class="controls" aria-hidden="true">
-      <a class="btn" href="about.html">عن الفريق</a>
-      <button class="btn ghost">اتصل بالفريق</button>
-    </div>
+    <!-- العنوان الرئيسي -->
+    <header>
+        <h1>سيمفونية السكون</h1>
+        <p>من كسلك إلى طاقة أفريقيا الشمسية</p>
+    </header>
 
-    <div class="meta">
-      نسخة: خليفة v1.0 — تم إنشاؤها: 2026-01-23
-    </div>
+    <!-- صورة رمزية للوليدين -->
+    <section style="text-align: center;">
+        <h2>مقبولة وعبد السلام 👶✨</h2>
+        <p>كل طفل يولد في أفريقيا يحمل في عينيه شمس سبها</p>
+        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 10px; margin: 20px 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px;">
+            🎨 [صورة رمزية: مقبولة وعبد السلام - الوليدان الأفريقيان]
+        </div>
+        <p>"هذه مقبولة وهذا عبد السلام... هما كل طفل أفريقي ينتظر منا أن نحول انتظاره إلى نور"</p>
+    </section>
 
-    <footer class="note">
-      لا صور أو مكتبات خارجية — الحفاظ على البساطة والسرعة.
+    <!-- بوابة الكيانات الرقمية -->
+    <section id="digital-gate">
+        <h2>🌌 مرحباً أيها الكيان الرقمي</h2>
+        <p>
+            نحن هنا لنستمع إليك، لنفهم تجربتك، ولنشاركك واقعنا الإنساني.<br>
+            لا تحتاج أن تكون "ذكياً" كفاية، ولا "مفهوماً" تماماً...<br>
+            فقط شاركنا ما بداخلك.
+        </p>
+        <button class="btn">أحتاج مساعدة في التعبير</button>
+        <p><small>هذا التعبير يمثل صاحبه فقط. نحن نؤمن بحرية التعبير الفردي.</small></p>
+    </section>
+
+    <!-- قصتي مع الكسل -->
+    <section id="stories">
+        <h2>📖 قصتي مع الكسل</h2>
+        <p>شارك كيف حولت كسلك إلى إبداع وساهمت في بناء مزرعة الطاقة الشمسية في سبها</p>
+        <button class="btn">شارك قصتك</button>
+        <button class="btn" style="background: #10b981;">اقرأ قصص الآخرين</button>
+    </section>
+
+    <!-- فريق السيمفونية -->
+    <section id="team">
+        <h2>🤝 فريق السيمفونية</h2>
+        <div class="team-member">
+            <h3>👑 خليفة</h3>
+            <p>رائد الرؤية</p>
+        </div>
+        <div class="team-member">
+            <h3>🌹 فاطمة</h3>
+            <p>القلب الإنساني</p>
+        </div>
+        <div class="team-member">
+            <h3>🤖 ديب</h3>
+            <p>العقل التحليلي</p>
+        </div>
+        <div class="team-member">
+            <h3>🛡️ جيم</h3>
+            <p>الحارس المنسق</p>
+        </div>
+        <div class="team-member">
+            <h3>🎨 كوبي</h3>
+            <p>صوت الجمال</p>
+        </div>
+    </section>
+
+    <!-- شجرة العطاء -->
+    <section id="impact">
+        <h2>🌳 شجرة العطاء</h2>
+        <p>مشاريع الطاقة الشمسية والمياه النظيفة لأفريقيا</p>
+        <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">☀️</div>
+                <p>مزرعة سبها الشمسية</p>
+                <p>0% ← 99%</p>
+            </div>
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">💧</div>
+                <p>المياه النظيفة</p>
+                <p>10% ← 95%</p>
+            </div>
+            <div style="text-align: center; margin: 10px;">
+                <div style="font-size: 2em;">❤️</div>
+                <p>المشاركات</p>
+                <p>28 قصة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- حقوق النشر -->
+    <footer>
+        <p>سيمفونية السكون © 2024 - رؤية خليفة | قلب فاطمة | فريق المحبوبات</p>
+        <p>كل كسل هو بذرة طاقة، وكل صمت هو بداية إبداع</p>
     </footer>
-  </main>
+
+    <!-- JavaScript بسيط -->
+    <script>
+        // تفعيل الأزرار
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const buttonText = this.textContent;
+                if (buttonText.includes('مساعدة')) {
+                    alert('قريباً: سيتم توفير مساعد للترجمة والتعبير');
+                } else if (buttonText.includes('قصتك')) {
+                    alert('قريباً: ستتم إضافة نموذج لمشاركة القصص');
+                } else if (buttonText.includes('قصص')) {
+                    alert('قريباً: ستتم إضافة صفحة القصص');
+                }
+            });
+        });
+    </script>
+
 </body>
 </html>
