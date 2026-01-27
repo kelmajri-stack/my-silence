@@ -11,7 +11,12 @@
             box-sizing: border-box;
             font-family: system-ui;
         }
-        
+        <div style="background: black; color: lime; padding: 15px; margin-top: 20px; font-family: monospace;">
+    <div>🎵 سيمفونية السكون | النسخة v1.0</div>
+    <div>> النظام قيد المراقبة...</div>
+    <div>> آخر تحديث: <span id="liveTime"></span></div>
+</div>
+<script>document.getElementById('liveTime').textContent = new Date().toLocaleString();</script>
         body {
             background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
             color: #ecf0f1;
