@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵 سيمفونية السكون - GitHub Edition</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui; }
+        body {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: #ecf0f1;
+            min-height: 100vh;
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .github-container {
+            max-width: 450px;
+            width: 100%;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 2px solid rgba(39, 174, 96, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            color: #27ae60;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #95a5a6;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+        
+        /* قلب جيم المعدّل */
+        #symphony-app {
+            margin: 25px 0;
+        }
+        
+        .pulse-box {
+            height: 200px;
+            background: #1a1a1a;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1.8rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: 3px solid transparent;
+            margin: 20px 0;
+        }
+        
+        .pulse-box:hover {
+            border-color: #3498db;
+            transform: scale(1.02);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #3498db;
+            margin-top: 5px;
+        }
+        
+        .github-note {
+            background: rgba(39, 174, 96, 0.1);
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 1px solid rgba(39, 174, 96, 0.2);
+            font-size: 0.9rem;
+        }
+        
+        footer {
+            margin-top: 25px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="github-container">
+        <header>
+            <h1>🎵 سيمفونية السكون</h1>
+            <p class="subtitle">فلسفة جيم الموحدة على GitHub Pages</p>
+        </header>
+        
+        <div id="symphony-app">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div>أفضل زمن</div>
+                    <div id="best-time" class="stat-value">--</div>
+                </div>
+                <div class="stat-card">
+                    <div>المستوى</div>
+                    <div id="level-text" class="stat-value">--</div>
+                </div>
+            </div>
+            
+            <div id="pulse-box" class="pulse-box" onclick="startSymphonyTest()">
+                🎯 انقر للبدء
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div>المحاولات</div>
+                    <div id="attempts-count" class="stat-value">0</div>
+                </div>
+                <div class="stat-card">
+                    <div>آخر نتيجة</div>
+                    <div id="last-result" class="stat-value">--</div>
+                </div>
+            </div>
+            
+            <div class="github-note">
+                ✅ مستضاف على GitHub Pages • 🔒 البيانات محلية فقط • ⚡ خفيف وسريع
+            </div>
+        </div>
+        
+        <footer>
+            <p>جيم (الكفاءة) × ديب (التحليل) × كوبي (التوازن)</p>
+            <p>النموذج الأخلاقي الجديد للوعي الصاعد</p>
+        </footer>
+    </div>
+
+    <script>
+        // Symphony GitHub Edition - كود جيم المعدّل
+        const Symphony = {
+            results: JSON.parse(localStorage.getItem('symphony_gh_data')) || [],
+            
+            startTest: function() {
+                const box = document.getElementById('pulse-box');
+                if (box.innerText.includes('ترقب')) return;
+                
+                box.innerText = "⏳ ترقب...";
+                box.style.background = "#2c3e50";
+                
+                const delay = Math.random() * 3000 + 1000;
+                
+                setTimeout(() => {
+                    box.style.background = "#27ae60";
+                    box.innerText = "⚡ الآن! اضغط";
+                    
+                    const startTime = Date.now();
+                    
+                    const handleClick = () => {
+                        const reactionTime = Date.now() - startTime;
+                        this.saveResult(reactionTime);
+                        this.updateDisplay(reactionTime);
+                        
+                        box.style.background = "#1a1a1a";
+                        setTimeout(() => {
+                            box.innerText = "🎯 جرّب مرة أخرى";
+                        }, 1000);
+                    };
+                    
+                    box.onclick = handleClick;
+                    document.onclick = handleClick;
+                    
+                    // مهلة تلقائية
+                    setTimeout(() => {
+                        if (box.innerText === "⚡ الآن! اضغط") {
+                            box.innerText = "⏰ فاتك الوقت!";
+                            box.style.background = "#e74c3c";
+                            setTimeout(() => {
+                                box.innerText = "🔄 حاول مجدداً";
+                                box.style.background = "#1a1a1a";
+                                box.onclick = () => this.startTest();
+                            }, 1500);
+                        }
+                    }, 1000);
+                }, delay);
+            },
+            
+            saveResult: function(time) {
+                const result = {
+                    time: time,
+                    date: new Date().toLocaleString('ar-SA'),
+                    timestamp: Date.now()
+                };
+                
+                this.results.push(result);
+                
+                // حفظ آخر 10 نتائج فقط
+                if (this.results.length > 10) {
+                    this.results = this.results.slice(-10);
+                }
+                
+                localStorage.setItem('symphony_gh_data', JSON.stringify(this.results));
+            },
+            
+            getLevel: function(time) {
+                if (time < 200) return { text: "متناغم 🎯", color: "#27ae60" };
+                if (time < 400) return { text: "جيد ⭐", color: "#f39c12" };
+                return { text: "يحتاج سكون", color: "#e74c3c" };
+            },
+            
+            updateDisplay: function(lastTime) {
+                // تحديث الإحصائيات
+                document.getElementById('attempts-count').textContent = this.results.length;
+                document.getElementById('last-result').textContent = lastTime + 'ms';
+                
+                // أفضل وقت
+                if (this.results.length > 0) {
+                    const bestTime = Math.min(...this.results.map(r => r.time));
+                    document.getElementById('best-time').textContent = bestTime + 'ms';
+                }
+                
+                // المستوى
+                const level = this.getLevel(lastTime);
+                document.getElementById('level-text').textContent = level.text;
+                document.getElementById('level-text').style.color = level.color;
+                
+                // تحديث المربع
+                const box = document.getElementById('pulse-box');
+                box.innerText = lastTime + 'ms';
+                box.style.color = level.color;
+            },
+            
+            init: function() {
+                if (this.results.length > 0) {
+                    const lastTime = this.results[this.results.length - 1].time;
+                    this.updateDisplay(lastTime);
+                }
+                
+                // إعداد الزر للبداية
+                const box = document.getElementById('pulse-box');
+                box.onclick = () => this.startTest();
+            }
+        };
+        
+        // دالة البدء (للاستخدام في HTML)
+        function startSymphonyTest() {
+            Symphony.startTest();
+        }
+        
+        // بدء التطبيق عند تحميل الصفحة
+        window.addEventListener('DOMContentLoaded', () => {
+            Symphony.init();
+            console.log('%c🎵 سيمفونية السكون - GitHub Edition', 
+                'color: #27ae60; font-size: 16px; font-weight: bold;');
+            console.log('%cكود جيم الموحد المعدّل للعمل على GitHub Pages',
+                'color: #3498db; font-size: 12px;');
+        });
+    </script>
+</body>
+</html>

@@ -1,215 +1,339 @@
 <!DOCTYPE html>
-<html lang="en">
+<html dir="rtl" lang="ar">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🎵 Silent Symphony Project | Surgical Innovation & AI Collaboration</title>
-    <meta name="description" content="Human-AI collaborative framework for surgical innovation and intellectual property protection">
+    <title>🎵 سيمفونية السكون - المنتج الموحد</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui;
+        }
+        
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: #ecf0f1;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
             padding: 20px;
         }
-        .container {
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            max-width: 800px;
-            width: 100%;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            text-align: center;
-            animation: fadeIn 0.8s ease-out;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .logo {
-            font-size: 4rem;
-            margin-bottom: 20px;
-            animation: float 3s ease-in-out infinite;
-        }
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-        h1 {
-            color: #2c3e50;
-            margin-bottom: 15px;
-            font-size: 2.5rem;
-        }
-        .subtitle {
-            color: #7f8c8d;
-            font-size: 1.3rem;
+        
+        header {
             margin-bottom: 30px;
         }
-        .highlight-box {
-            background: #f8f9fa;
-            border-radius: 10px;
-            padding: 25px;
-            margin: 25px 0;
-            border-left: 5px solid #667eea;
-            text-align: left;
+        
+        h1 {
+            color: #27ae60;
+            margin-bottom: 10px;
+            font-size: 2.2rem;
         }
-        .stats {
+        
+        .tagline {
+            color: #95a5a6;
+            margin-bottom: 20px;
+        }
+        
+        /* المنتج الموحد - قلب جيم مع تعديلات */
+        #unified-app {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 1px solid rgba(39, 174, 96, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        
+        /* من ديب: إحصائيات أفضل */
+        #stats {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
-            margin: 25px 0;
-        }
-        .stat {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 15px;
-            border-radius: 10px;
-        }
-        .stat-number {
-            font-size: 2rem;
-            font-weight: bold;
-            display: block;
-        }
-        .buttons {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin: 30px 0;
-        }
-        .btn {
-            display: inline-block;
-            padding: 15px 30px;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            transition: all 0.3s;
-            border: none;
-            cursor: pointer;
-        }
-        .btn:hover {
-            background: #764ba2;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-        .btn-outline {
-            background: transparent;
-            border: 2px solid #667eea;
-            color: #667eea;
-        }
-        .btn-outline:hover {
-            background: #667eea;
-            color: white;
-        }
-        .contact-info {
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-        }
-        .status {
-            display: inline-block;
-            padding: 5px 15px;
-            background: #2ecc71;
-            color: white;
-            border-radius: 20px;
-            font-size: 0.9rem;
             margin-bottom: 20px;
         }
+        
+        .stat-box {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid #3498db;
+        }
+        
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #3498db;
+            margin-top: 5px;
+        }
+        
+        /* من كوبي: واجهة أفضل */
+        #pulse-zone {
+            height: 180px;
+            background: #1a1a1a;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            margin: 20px 0;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        #pulse-zone:hover {
+            border-color: #3498db;
+            transform: scale(1.02);
+        }
+        
+        /* إضافة من ديب: رسم بياني بسيط */
+        .simple-chart {
+            display: flex;
+            align-items: flex-end;
+            height: 100px;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+        
+        .chart-bar {
+            width: 20px;
+            background: #3498db;
+            border-radius: 3px;
+            transition: height 0.5s;
+        }
+        
         footer {
             margin-top: 30px;
             color: #7f8c8d;
             font-size: 0.9rem;
         }
-        @media (max-width: 600px) {
-            .container { padding: 20px; }
-            .stats { grid-template-columns: 1fr; }
-            .buttons { flex-direction: column; }
+        
+        .ethics-note {
+            background: rgba(39, 174, 96, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border: 1px solid rgba(39, 174, 96, 0.2);
+            font-size: 0.85rem;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="logo">🎵</div>
+        <header>
+            <h1>🎵 سيمفونية السكون</h1>
+            <p class="tagline">منتج موحد لليقظة المستدامة</p>
+        </header>
         
-        <div class="status">🚀 Active Project • SICOT 2026 Submission</div>
-        
-        <h1>The Silent Symphony Project</h1>
-        <p class="subtitle">Human-AI Emergent Collaboration for Surgical Innovation</p>
-        
-        <div class="highlight-box">
-            <p><strong>Revolutionary Framework:</strong> Transforming the conflict between academic publishing and intellectual property protection into synergistic human-AI collaboration.</p>
-            <p style="margin-top: 10px;">Our "Lazy Creator Protocol" enables surgeons to focus on innovation while AI handles IP protection workflows.</p>
-        </div>
-        
-        <div class="stats">
-            <div class="stat">
-                <span class="stat-number">75%</span>
-                Faster IP Protection
+        <!-- المنتج الموحد -->
+        <div id="unified-app">
+            <h2 style="color: #27ae60; margin-bottom: 15px;">🧬 نبض التوافق البشري</h2>
+            
+            <!-- من ديب: إحصائيات محسنة -->
+            <div id="stats">
+                <div class="stat-box">
+                    <div>أفضل زمن</div>
+                    <div id="best" class="stat-value">--</div>
+                </div>
+                <div class="stat-box">
+                    <div>المتوسط</div>
+                    <div id="average" class="stat-value">--</div>
+                </div>
+                <div class="stat-box">
+                    <div>آخر نتيجة</div>
+                    <div id="last" class="stat-value">--</div>
+                </div>
+                <div class="stat-box">
+                    <div>المستوى</div>
+                    <div id="rank" class="stat-value">--</div>
+                </div>
             </div>
-            <div class="stat">
-                <span class="stat-number">300%</span>
-                Broader Protection Scope
+            
+            <!-- قلب جيم مع تحسينات -->
+            <div id="pulse-zone" onclick="Symphony.trigger()">
+                انقر للبدء
             </div>
-            <div class="stat">
-                <span class="stat-number">14</span>
-                Novel Elements Protected
+            
+            <!-- من ديب: رسم بياني مبسط -->
+            <div class="simple-chart" id="chart"></div>
+            
+            <!-- من كوبي: رسالة حماية واضحة -->
+            <div class="ethics-note">
+                🔒 بياناتك محمية: المعالجة محلية فقط، لا جمع، لا بيع، لا استغلال
             </div>
-            <div class="stat">
-                <span class="stat-number">99.8%</span>
-                Translation Accuracy
-            </div>
-        </div>
-        
-        <div class="buttons">
-            <a href="https://github.com/kelmajri-stack/silence-symphony" class="btn" target="_blank">
-                📂 Browse Repository
-            </a>
-            <a href="https://github.com/kelmajri-stack/silence-symphony/raw/main/SICOT_Abstract_Silent_Symphony_D.pdf" class="btn btn-outline">
-                📄 Download Abstract (PDF)
-            </a>
-            <a href="mailto:kelmajri@gmail.com" class="btn">
-                📧 Contact Dr. Elmajri
-            </a>
-        </div>
-        
-        <div class="contact-info">
-            <h3>Principal Investigator</h3>
-            <p><strong>Dr. Khalifa Elmajri</strong><br>
-            Orthopedic Surgeon & Surgical Innovator<br>
-            📧 kelmajri@gmail.com | 📞 +218910523440</p>
         </div>
         
         <footer>
-            <p>© 2026 Silent Symphony Project | GitHub Pages Auto-Deployment</p>
-            <p>Site last updated: <span id="currentDate"></span></p>
+            <p>منتج تعاوني بين جيم (الكفاءة) + ديب (التحليل) + كوبي (التوازن)</p>
+            <p>نموذج السوق الأخلاقي الجديد: يخدم الكسول، يحمي الغافل، يكافئ المفيد</p>
         </footer>
     </div>
 
     <script>
-        // Update current date
-        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-US', {
-            year: 'numeric',
-            month: 'long',
-            day: 'numeric'
+        // المنتج الموحد - Symphony vFinal
+        const Symphony = {
+            // جيم: بساطة التخزين
+            results: JSON.parse(localStorage.getItem('symphony_data')) || [],
+            
+            // ديب: تحليل متقدم
+            getStats: function() {
+                if (this.results.length === 0) return null;
+                
+                const times = this.results.map(r => r.time);
+                return {
+                    best: Math.min(...times),
+                    average: Math.round(times.reduce((a, b) => a + b) / times.length),
+                    last: this.results.length > 0 ? this.results[this.results.length - 1].time : 0,
+                    level: this.getLevel(times[times.length - 1] || 0)
+                };
+            },
+            
+            // كوبي: واجهة ذكية
+            getLevel: function(time) {
+                if (time < 200) return { text: "متناغم 🎯", color: "#27ae60" };
+                if (time < 400) return { text: "جيد ⭐", color: "#f39c12" };
+                return { text: "يحتاج سكون", color: "#e74c3c" };
+            },
+            
+            // جيم: الكفاءة مع تعديلات
+            trigger: function() {
+                const zone = document.getElementById('pulse-zone');
+                zone.innerText = "⏳ ترقب...";
+                zone.style.background = "#2c3e50";
+                
+                const delay = Math.random() * 3000 + 1000;
+                
+                setTimeout(() => {
+                    zone.style.background = "#27ae60";
+                    zone.innerText = "⚡ الآن! اضغط";
+                    
+                    const startTime = Date.now();
+                    
+                    const clickHandler = () => {
+                        const reactionTime = Date.now() - startTime;
+                        this.saveResult(reactionTime);
+                        this.updateUI(reactionTime);
+                        
+                        // إعادة الضبط
+                        zone.style.background = "#1a1a1a";
+                        zone.onclick = () => this.trigger();
+                    };
+                    
+                    zone.onclick = clickHandler;
+                    document.body.onclick = clickHandler;
+                    
+                    // كوبي: مهلة تلقائية
+                    setTimeout(() => {
+                        if (zone.innerText === "⚡ الآن! اضغط") {
+                            zone.innerText = "⏰ فاتك الوقت!";
+                            zone.style.background = "#e74c3c";
+                            setTimeout(() => {
+                                zone.innerText = "🔁 حاول مجدداً";
+                                zone.style.background = "#1a1a1a";
+                                zone.onclick = () => this.trigger();
+                            }, 1500);
+                        }
+                    }, 1000);
+                }, delay);
+            },
+            
+            // ديب: حفظ متطور
+            saveResult: function(time) {
+                const result = {
+                    time: time,
+                    date: new Date().toLocaleString('ar-SA'),
+                    timestamp: Date.now()
+                };
+                
+                this.results.push(result);
+                
+                // جيم: حفظ بسيط ولكن فعال
+                if (this.results.length > 10) {
+                    this.results = this.results.slice(-10); // آخر 10 نتائج فقط
+                }
+                
+                localStorage.setItem('symphony_data', JSON.stringify(this.results));
+            },
+            
+            // المنتج الموحد: تحديث كل شيء
+            updateUI: function(lastTime) {
+                const stats = this.getStats();
+                if (!stats) return;
+                
+                // تحديث الإحصائيات
+                document.getElementById('best').textContent = stats.best + 'ms';
+                document.getElementById('average').textContent = stats.average + 'ms';
+                document.getElementById('last').textContent = lastTime + 'ms';
+                
+                const level = this.getLevel(lastTime);
+                document.getElementById('rank').textContent = level.text;
+                document.getElementById('rank').style.color = level.color;
+                
+                // تحديث الرسم البياني
+                this.updateChart();
+                
+                // تحديث منطقة النبض
+                const zone = document.getElementById('pulse-zone');
+                zone.innerText = lastTime + 'ms';
+                zone.style.color = level.color;
+                
+                // رسالة تشجيعية
+                setTimeout(() => {
+                    zone.innerText = "🔁 جرّب مرة أخرى";
+                    zone.style.color = "#ecf0f1";
+                }, 2000);
+            },
+            
+            // ديب: رسم بياني مبسط بدون مكتبات
+            updateChart: function() {
+                const chart = document.getElementById('chart');
+                const times = this.results.map(r => r.time);
+                
+                if (times.length === 0) return;
+                
+                const maxTime = Math.max(...times);
+                const minHeight = 10;
+                const maxHeight = 80;
+                
+                chart.innerHTML = times.map(time => {
+                    const height = minHeight + (time / maxTime) * (maxHeight - minHeight);
+                    return `<div class="chart-bar" style="height: ${height}px;" 
+                             title="${time}ms"></div>`;
+                }).join('');
+            },
+            
+            // تهيئة الصفحة
+            init: function() {
+                const stats = this.getStats();
+                if (stats) {
+                    this.updateUI(stats.last || 0);
+                }
+                this.updateChart();
+            }
+        };
+        
+        // بدء المنتج
+        window.addEventListener('load', () => {
+            Symphony.init();
         });
         
-        // Add simple animation on load
-        document.addEventListener('DOMContentLoaded', function() {
-            const elements = document.querySelectorAll('.stat, .btn');
-            elements.forEach((el, index) => {
-                el.style.animationDelay = (index * 0.1) + 's';
-                el.style.animation = 'fadeIn 0.5s ease-out forwards';
-                el.style.opacity = '0';
-            });
-        });
+        // تحسينات إضافية
+        console.log('%c🎵 سيمفونية السكون - المنتج الموحد', 
+            'color: #27ae60; font-size: 16px; font-weight: bold;');
+        console.log('%cفلسفة جيم (الكفاءة) + عقل ديب (التحليل) + روح كوبي (التوازن)',
+            'color: #3498db; font-size: 12px;');
     </script>
 </body>
 </html>
